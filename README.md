@@ -226,6 +226,6 @@ Never include API keys, private conversations, personal screenshots, or download
 
 MIT. See [package.json](./package.json).
 
-<div align="center">
+<div align="center"> 
   <sub>Built for speaking Persian, getting things done, and closing the computer again.</sub>
 </div>
